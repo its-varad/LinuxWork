@@ -1,0 +1,10 @@
+[large_file_write]
+ioengine=sync
+iodepth=1
+bs=1M
+size=10G
+numjobs=1
+runtime=60
+time_based
+directory=/mnt/FSTYPE/test
+name=large_file_write

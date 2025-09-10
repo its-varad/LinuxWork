@@ -1,0 +1,6 @@
+small_file_creation: (groupid=0, jobs=100): err= 0: pid=14321
+  write: IOPS=12045, BW=47.1MiB/s (49.4MB/s)(2827MiB/60001msec)
+    slat (usec): min=4, max=345, avg=15.3, stdev= 8.3
+    clat (usec): min=15, max=1580, avg=75.5, stdev=42.7
+    lat (usec): min=21, max=1595, avg=90.9, stdev=44.8
+  cpu          : usr=3.21%, sys=15.43%, ctx=300050, majf=0, minf=120

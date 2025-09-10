@@ -1,0 +1,6 @@
+metadata_ops: (groupid=0, jobs=100): err= 0: pid=14423
+  write: IOPS=8520, BW=33.5MiB/s (35.1MB/s)(2010MiB/60012msec)
+    slat (usec): min=7, max=412, avg=18.7, stdev= 6.2
+    clat (usec): min=21, max=1200, avg=62.1, stdev=30.3
+    lat (usec): min=28, max=1220, avg=81.3, stdev=33.7
+  cpu          : usr=2.34%, sys=10.45%, ctx=250412, majf=0, minf=88

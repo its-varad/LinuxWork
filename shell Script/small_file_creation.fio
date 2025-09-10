@@ -1,0 +1,10 @@
+[small_file_creation]
+ioengine=sync
+iodepth=1
+bs=4k
+size=1M
+numjobs=100
+runtime=60
+time_based
+directory=/mnt/FSTYPE/test
+name=small_file_creation

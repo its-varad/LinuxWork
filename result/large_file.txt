@@ -1,0 +1,6 @@
+large_file_write: (groupid=0, jobs=1): err= 0: pid=14375
+  write: IOPS=9754, BW=9533MiB/s (9999MB/s)(10.0GiB/10234msec)
+    slat (usec): min=10, max=432, avg=20.4, stdev= 5.6
+    clat (usec): min=32, max=1500, avg=55.3, stdev=22.1
+    lat (usec): min=43, max=1520, avg=75.8, stdev=25.4
+  cpu          : usr=1.22%, sys=4.56%, ctx=10032, majf=0, minf=48
