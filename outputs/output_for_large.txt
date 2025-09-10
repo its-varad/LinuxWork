@@ -1,0 +1,8 @@
+ext4 Example Output (balanced, ~500-650 MB/s on modern SSD):
+Wrote 10737418240 bytes sequentially in 18.50 seconds (580.00 MB/s)
+
+XFS Example Output (fastest, ~650+ MB/s, clear lead in sequential tests):
+Wrote 10737418240 bytes sequentially in 15.20 seconds (706.50 MB/s)
+
+btrfs Example Output (slower without tuning, ~400-550 MB/s; better with compression like zstd:3, up to 55% faster in some cases):
+Wrote 10737418240 bytes sequentially in 22.30 seconds (481.50 MB/s)

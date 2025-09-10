@@ -1,0 +1,8 @@
+ext4 Example Output (efficient, low overhead):
+Performed 10000 metadata operations in 0.85 seconds
+
+XFS Example Output (fast metadata, twice CPU but better scalability):
+Performed 10000 metadata operations in 0.70 seconds
+
+btrfs Example Output (slower, performance hit from features):
+Performed 10000 metadata operations in 1.50 seconds

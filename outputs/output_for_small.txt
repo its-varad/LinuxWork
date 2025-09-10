@@ -1,0 +1,8 @@
+ext4 Example Output (fast, ~14 µs/file scaled from billion-file tests):
+Created 100000 small files in 1.40 seconds
+
+XFS Example Output (slower, ~31 µs/file):
+reated 100000 small files in 3.10 seconds
+
+btrfs Example Output (variable, ~12 µs/file but can degrade; often 20% faster reads but writes similar or better with compression):
+Created 100000 small files in 1.20 seconds

@@ -1,0 +1,14 @@
+To compare the performance of ext4, XFS, and btrfs, I'll provide a custom C-based benchmark suite. This approach allows precise control over operations like file creation and metadata manipulation, which are harder to isolate with tools like fio (though fio is excellent for I/O-heavy workloads). The suite consists of three separate C programs, one for each workload: small file creation, large file sequential writes, and metadata-heavy operations.
+To run these benchmarks:
+
+Prepare three separate partitions or loopback devices (e.g., using dd, losetup, and mkfs) formatted with ext4, XFS, and btrfs respectively. For example:
+
+dd if=/dev/zero of=ext4.img bs=1G count=10
+losetup /dev/loop0 ext4.img
+mkfs.ext4 /dev/loop0 (repeat for XFS with mkfs.xfs, btrfs with mkfs.btrfs)
+
+
+Mount each to a test directory (e.g., /mnt/ext4, /mnt/xfs, /mnt/btrfs).
+Compile the C programs with gcc -o benchmark_small small_files.c -O2 (similarly for others).
+Run each program in the mounted directory, e.g., ./benchmark_small /mnt/ext4 100000 (adjust parameters as needed).
+Measure performance using time or internal timing, and compare across file systems. Run multiple times for averages, and clear caches between runs (e.g., echo 3 > /proc/sys/vm/drop_caches).
